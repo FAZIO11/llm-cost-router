@@ -1,0 +1,162 @@
+[
+ {
+  "i": 0,
+  "id": "mtbench-126",
+  "model": "strong",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 1,
+  "id": "mtbench-123",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 10.0,
+  "manual": 9
+ },
+ {
+  "i": 2,
+  "id": "mtbench-132",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 10.0,
+  "manual": 9
+ },
+ {
+  "i": 3,
+  "id": "mtbench-139",
+  "model": "strong",
+  "turn": 1,
+  "judge": 8.0,
+  "manual": 6
+ },
+ {
+  "i": 4,
+  "id": "mtbench-160",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 5,
+  "id": "mtbench-151",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 6,
+  "id": "mtbench-112",
+  "model": "strong",
+  "turn": 1,
+  "judge": 10.0,
+  "manual": 9
+ },
+ {
+  "i": 7,
+  "id": "mtbench-117",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 10.0,
+  "manual": 9
+ },
+ {
+  "i": 8,
+  "id": "mtbench-104",
+  "model": "strong",
+  "turn": 1,
+  "judge": 2.0,
+  "manual": 9
+ },
+ {
+  "i": 9,
+  "id": "mtbench-102",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 3.0,
+  "manual": 3
+ },
+ {
+  "i": 10,
+  "id": "mtbench-100",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 11,
+  "id": "mtbench-92",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 6.0,
+  "manual": 7
+ },
+ {
+  "i": 12,
+  "id": "mtbench-150",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 7
+ },
+ {
+  "i": 13,
+  "id": "mtbench-147",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 14,
+  "id": "mtbench-81",
+  "model": "cheap",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 8
+ },
+ {
+  "i": 15,
+  "id": "mtbench-89",
+  "model": "strong",
+  "turn": 1,
+  "judge": 9.0,
+  "manual": 7
+ },
+ {
+  "i": 16,
+  "id": "mtbench-134",
+  "model": "strong",
+  "turn": 2,
+  "judge": 10.0,
+  "manual": 9
+ },
+ {
+  "i": 17,
+  "id": "mtbench-99",
+  "model": "cheap",
+  "turn": 2,
+  "judge": 6.0,
+  "manual": 4
+ },
+ {
+  "i": 18,
+  "id": "mtbench-150",
+  "model": "cheap",
+  "turn": 2,
+  "judge": 9.0,
+  "manual": 7
+ },
+ {
+  "i": 19,
+  "id": "mtbench-96",
+  "model": "cheap",
+  "turn": 2,
+  "judge": 9.0,
+  "manual": 8
+ }
+]
