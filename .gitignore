@@ -52,3 +52,6 @@ models/*.joblib
 
 # Docker
 .dockerignore
+
+# Benchmark API cache
+bench_cache/
